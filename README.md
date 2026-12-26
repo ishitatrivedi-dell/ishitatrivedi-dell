@@ -1,256 +1,314 @@
 # 👋 Hi, I'm Ishita Trivedi
 
-<h3 align="center">Computer Science Student | Backend Development | AI-Powered Applications | Data Structures & Algorithms</h3>
+<h3 align="center">Computer Science Student | Backend Development | Full-Stack Engineering | Problem Solving</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ishita-trivedi0611/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://ishita-trivedi.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=vercel" alt="Portfolio"/>
-  </a>
-  <a href="mailto:ishita.trivedi.cg@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail" alt="Gmail"/>
-  </a>
+  <a href="https://www.linkedin.com/in/ishita-trivedi0611/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://ishita-trivedi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="mailto:ishita.trivedi.cg@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=IshitaTrivedi06&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=IshitaTrivedi06&label=Profile%20Views&color=blueviolet&style=flat-square" />
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-🎓 B.Tech Computer Science student at Rai University.
+I'm a B.Tech Computer Science student who enjoys building practical software, designing backend systems, and solving engineering problems.
 
-💻 Interested in backend engineering, AI-powered applications, and problem-solving.
+- 🎓 Computer Science student at Rai University.
+- 💻 Interested in Backend Engineering and Full-Stack Development.
+- 🗄️ Working with databases, REST APIs, and modular application architecture.
+- ☕ Currently building a full-stack Café Management & Digital Menu Platform.
+- 🧠 Practicing Data Structures & Algorithms.
+- 🏆 Healthcare Track Winner at CRAFTATHON GU 2026.
+- 🌱 Exploring Java, Spring Boot, Python, FastAPI, Docker, and Cloud Technologies.
 
-🐍 Exploring Python, Django, REST APIs, and modern web technologies.
-
-🧠 Practicing Data Structures & Algorithms through LeetCode.
-
-⚙️ Interested in databases, system design, document processing, and building reliable software.
-
-🚀 I enjoy turning complex problems into practical applications and learning by building real-world projects.
-
----
-
-## 🚀 Currently Working On
-
-### ⚖️ AI-Powered Legal Contract Analysis
-
-Building a web application that helps users understand, question, and compare legal contracts using AI.
-
-The goal is to make contract analysis more transparent by ensuring that answers are grounded in the uploaded documents and supported by verifiable evidence.
-
-**Planned and in-progress capabilities:**
-
-* 📄 Upload and process PDF and DOCX contracts.
-* 💬 Ask questions about documents through an interactive chat interface.
-* ⚡ Stream AI-generated responses in real time.
-* 🔎 Verify extracted quotations against the original document text.
-* 📍 Navigate to and highlight the source passage behind a citation.
-* 📚 Maintain a searchable library of uploaded documents and document-specific chat histories.
-* 🔗 Ask questions across multiple documents and compare their contents.
-* ⚖️ Compare contract versions to identify meaningful clause-level changes.
-* 🧩 Explore agentic document research or another advanced document-editing capability.
-
-**Engineering challenges I'm exploring:**
-
-* Reliable document parsing and text normalization.
-* Handling long contracts through chunking and retrieval.
-* Preventing fabricated quotations from being presented as genuine.
-* Mapping extracted text back to the correct document location.
-* Designing useful loading, streaming, cancellation, and error states.
-
-**Tech stack:** Next.js (planned/preferred), AI model APIs, PDF/DOCX processing, and supporting backend technologies.
-
-*Project status: In development. Features will be marked complete as they are implemented and tested.*
+I believe in learning by building, understanding systems deeply, and developing software that solves real-world problems.
 
 ---
 
-## 🏆 Featured Projects
+## 🚀 Currently Building
 
-### ⚖️ AI-Powered Legal Contract Analysis
+### ☕ Café Management & Digital Menu Platform
 
-An AI-assisted contract analysis application focused on evidence-backed answers and meaningful document comparisons.
+<p>
+  <img src="https://img.shields.io/badge/Status-Active%20Development-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/Type-Full--Stack%20Application-blue?style=flat-square" />
+</p>
 
-**Key engineering goals**
+My primary project right now is a full-stack digital platform for a vegetarian café.
 
-* Document ingestion and text extraction.
-* Question answering with verified citations.
-* Large-document processing and retrieval.
-* Citation navigation and highlighting.
-* Clause-level contract comparison.
+The application is designed around a modular menu architecture that supports multiple cuisines, meal periods, food items, and eventually customer ordering.
 
-**Focus:** AI integration, backend engineering, document processing, and reliability.
+**The goal:** Build a complete digital foundation for a café, from menu discovery to customer ordering and management.
 
-### 🚦 Airport Management System — DSA Project
+#### 🍽️ Application Features
 
-A simulation of airport operations demonstrating the practical application of Data Structures & Algorithms.
+- Multi-cuisine menu architecture.
+- North Indian and South Indian menu sections.
+- Breakfast, lunch, and dinner meal periods.
+- Categorized vegetarian food items.
+- Individual food details.
+- Dynamic cuisine and menu navigation.
+- Reusable food and meal-period components.
+- Customer authentication foundation.
+- Planned shopping cart and ordering functionality.
 
-**Concepts explored**
+#### ⚙️ Backend Engineering
 
-* Graphs and graph traversal.
-* Trees and hierarchical structures.
-* Queues and priority queues.
-* Heaps and hash maps.
-* Searching and sorting.
-* Scheduling algorithms.
+- PostgreSQL database architecture.
+- Prisma ORM and database migrations.
+- Reusable meal-period data models.
+- Generic menu APIs.
+- Cuisine-based menu organization.
+- Decimal-safe food pricing.
+- Authentication backend foundation.
+- Centralized API architecture.
+- Structured database relationships.
 
-### 💻 LeetCode Solutions
+#### 🎨 Frontend Engineering
 
-A growing collection of coding problems focused on developing algorithmic thinking and writing efficient solutions.
+- React-based application.
+- Reusable UI components.
+- Dynamic cuisine selection.
+- Meal-period navigation.
+- API-integrated menu pages.
+- Food listing and detail views.
+- Loading and error states.
+- Cuisine-specific visual themes.
 
-**Topics**
+#### 🛠️ Technology Stack
 
-* Arrays and strings
-* Linked lists, stacks, and queues
-* Binary search and two pointers
-* Sliding window and hash maps
-* Trees and graphs
-* BFS and DFS
-* Greedy algorithms
-* Dynamic programming
-* Recursion and backtracking
+<p>
+  <img src="https://skillicons.dev/icons?i=react,js,nodejs,express,postgres,prisma,css" />
+</p>
+
+#### 📍 Development Progress
+
+| Module | Status |
+|---|---|
+| PostgreSQL Database Schema | ✅ Completed |
+| Prisma Setup & Initial Migration | ✅ Completed |
+| Meal Period Models | ✅ Completed |
+| Backend Authentication Foundation | ✅ Implemented |
+| Generic Menu APIs | ✅ Implemented |
+| Sample Indian Menu Data | ✅ Implemented |
+| Cuisine Selection UI | ✅ Completed |
+| Meal Period Navigation | ✅ Completed |
+| Food Listing & Details | ✅ Completed |
+| Reusable Menu Components | ✅ Completed |
+| Frontend Menu API Integration | ✅ Completed |
+| Backend Tests | ✅ Passing |
+| Frontend Production Build | ✅ Passing |
+| Login & Registration Integration | 🔄 Pending |
+| Cart Functionality | 🔄 Pending |
+| Complete Menu Data | 🔄 In Progress |
+| Customer Ordering Workflow | 📌 Planned |
+| Order Management | 📌 Planned |
+| Production Deployment | 📌 Planned |
 
 ---
 
-## 🛠️ Tech Stack
+## 🏆 Achievements & Contributions
 
-### 💻 Languages
+### 🏥 CRAFTATHON GU 2026 — Healthcare Track Winner
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="45" alt="C++"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="45" alt="C"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="45" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="45" alt="JavaScript"/>
+- Participated in a 36-hour hackathon at Gandhinagar University.
+- Developed MedTrack, a healthcare solution addressing medication non-adherence.
+- Collaborated on developing a practical healthcare-focused solution.
+
+**Achievement: 🥇 First Rank — Healthcare Track**
+
+### 🔐 Open Source — SecureOps
+
+Contributed to an open-source security incident management project.
+
+**Contribution:**
+- Implemented pagination for the incident retrieval API.
+- Added optional `limit` and `offset` parameters.
+- Worked with FastAPI backend functionality.
+- Contributed tests for the implementation.
+
+**Result:** 254 test cases passed.
+
+---
+
+## 💻 Other Projects
+
+### 📅 Skill Scheduler
+
+A student productivity platform for organizing academic activities and tracking learning progress.
+
+**Features:**
+- User authentication and access control.
+- Learning progress tracking.
+- To-do management.
+- Notes management.
+- Quiz generation from notes.
+- Examination scheduling.
+
+**Tech Stack:** React, Material UI, Node.js, Express.js, MongoDB.
+
+🔗 [Live Application](https://skill-scheduler5.onrender.com)
+
+### ⚖️ AI-Powered Legal Contract Analyzer
+
+An AI-assisted document analysis concept focused on helping users understand and compare legal contracts.
+
+**Planned Features:**
+- PDF and DOCX processing.
+- Document-based question answering.
+- Evidence-backed AI responses.
+- Citation verification.
+- Source passage navigation.
+- Cross-document search.
+- Contract version comparison.
+
+**Focus:** AI integration, document processing, retrieval, and backend engineering.
+
+### 🚦 Airport Management System
+
+A Data Structures & Algorithms project simulating airport operations.
+
+**Concepts:**
+- Graphs and graph traversal.
+- Trees and hierarchical structures.
+- Queues and priority queues.
+- Heaps and hash maps.
+- Searching and sorting.
+- Scheduling algorithms.
+
+---
+
+## 🛠️ Technical Skills
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,c,js" />
 </p>
 
-### ⚙️ Backend Development
+### Backend Development
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="45" alt="Django"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="45" alt="Node.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="45" alt="Express.js"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,django" />
 </p>
 
-### 🎨 Frontend Development
+### Frontend Development
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="45" alt="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="45" alt="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="45" alt="CSS3"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="45" alt="JavaScript"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,materialui" />
 </p>
 
-### 🗄️ Databases
+### Databases & ORM
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="45" alt="MongoDB"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="45" alt="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="45" alt="SQLite"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,prisma" />
 </p>
 
-### 🧰 Tools & Platforms
+### DevOps & Development Tools
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="45" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="45" alt="GitHub"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="45" alt="Postman"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="45" alt="Linux"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="45" alt="VS Code"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,jenkins,linux,fedora,postman,figma,vscode" />
 </p>
 
 ---
 
-## 🧠 Currently Learning
+## 🧠 Data Structures & Algorithms
 
-* Python and Django
-* Django REST Framework
-* Backend architecture and REST APIs
-* Advanced Data Structures & Algorithms
-* Graph algorithms and dynamic programming
-* AI integration and reliable document question answering
-* Database Management Systems
-* Operating Systems and Computer Networks
-* System design fundamentals
+Actively improving problem-solving skills through LeetCode and algorithmic practice.
 
----
+**Topics:**
 
-## 📈 LeetCode
+- Arrays and Strings
+- Hashing
+- Two Pointers
+- Sliding Window
+- Binary Search
+- Linked Lists
+- Stacks and Queues
+- Trees and Graphs
+- BFS and DFS
+- Greedy Algorithms
+- Dynamic Programming
+- Recursion and Backtracking
+- Disjoint Set Union
+- Shortest Path Algorithms
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/IshitaTrivedi06?theme=dark&font=Fira%20Code" alt="LeetCode Stats"/>
+  <img src="https://leetcard.jacoblin.cool/IshitaTrivedi06?theme=dark&font=Fira%20Code&ext=heatmap" width="500" alt="LeetCode Statistics" />
 </p>
 
 ---
 
+## 📚 Currently Learning
+
+- Advanced Java and Spring Boot
+- Python and FastAPI
+- Backend Architecture and REST APIs
+- Advanced DSA and Graph Algorithms
+- Database Design and Query Optimization
+- Docker and CI/CD
+- Cloud Computing
+- System Design Fundamentals
+- AI Integration and Intelligent Applications
+
+---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=ishitatrivedi-dell&show_icons=true&theme=tokyonight&hide_border=true"
-    height="180"
-    alt="GitHub Stats"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishitatrivedi-dell&layout=compact&theme=tokyonight&hide_border=true"
-    height="180"
-    alt="Most Used Languages"
-  />
+  <img src="https://github-readme-stats.vercel.app/api?username=ishitatrivedi-dell&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishitatrivedi-dell&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=ishitatrivedi-dell&theme=tokyonight&hide_border=true"
-    alt="GitHub Contribution Streak"
-  />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ishitatrivedi-dell&theme=tokyonight&hide_border=true" width="65%" alt="GitHub Contribution Streak" />
 </p>
 
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=ishitatrivedi-dell&theme=tokyo-night&hide_border=true"
-    alt="GitHub Contribution Graph"
-  />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ishitatrivedi-dell&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Activity Graph" />
 </p>
-
 
 ---
 
-## 🎯 What I Enjoy Building
+## 🎯 Areas of Interest
 
-* AI-powered web applications
-* Backend services and REST APIs
-* Document processing and intelligent search
-* Data Structures & Algorithms projects
-* Database-driven applications
-* Software that solves practical problems
+- Backend Engineering
+- Full-Stack Application Development
+- Database Engineering
+- System Design and Architecture
+- AI-Powered Applications
+- Cloud Computing and DevOps
+- Software Engineering
+- Data Structures & Algorithms
+- Building Technology Products
 
 ---
 
 ## 🤝 Let's Connect
 
+I'm always happy to connect with developers, engineers, founders, and people who enjoy building interesting things.
+
 <p align="center">
   <a href="https://www.linkedin.com/in/ishita-trivedi0611/">
-    <img src="https://img.shields.io/badge/LinkedIn-Ishita%20Trivedi-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://ishita-trivedi.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=vercel" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-Explore-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="mailto:ishita.trivedi.cg@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Email-red?style=for-the-badge&logo=gmail" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
-
----
 
 <p align="center">
   <i>"First, solve the problem. Then, write the code."</i>
   <br/><br/>
   ⭐ Thanks for visiting my profile!
   <br/>
-  Always learning, building, and improving. 🚀
+  <b>Building. Learning. Improving. 🚀</b>
 </p>
